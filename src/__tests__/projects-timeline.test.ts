@@ -6,9 +6,9 @@ import type { Locale } from "@/i18n/types";
 const LOCALES = Object.keys(translations) as Locale[];
 
 describe("Monitor zo slovenčiny as a project", () => {
-  it("is the third project card, after Caterpillar and this site", () => {
+  it("is the third project card, after the enterprise client project and this site", () => {
     expect(projects.map((p) => p.title)).toEqual([
-      "QA Automation @ Caterpillar",
+      "QA Automation @ Enterprise client",
       "lvtesting.eu",
       "Full-Stack Development @ Monitor zo slovenčiny",
     ]);

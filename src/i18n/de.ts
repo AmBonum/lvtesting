@@ -56,8 +56,8 @@ export const de: Translations = {
     badgeDev: "Dev",
     items: [
       {
-        title: "QA Automatisierung @ Caterpillar",
-        subtitle: "Enterprise-Plattform-Tests · über Moxymind",
+        title: "QA Automatisierung @ Enterprise-Kunde",
+        subtitle: "Enterprise-Plattform-Tests · internationaler Industriekunde (NDA)",
         description:
           "Beitrag zur Testautomatisierung einer internen Plattform für dynamische Inspektionsformulare und Arbeitsabläufe. Aufbau von Playwright-Test-Suites, Erstellen von Testplänen und Testfällen und Verbesserung von QA-Prozessen mit modernen Tools.",
         highlights: [
@@ -121,7 +121,7 @@ export const de: Translations = {
       },
       {
         role: "QA Automation Engineer",
-        company: "Caterpillar Slovakia · über Moxymind",
+        company: "Vertragsarbeit über ein IT-Beratungsunternehmen",
         period: "Aug 2024 – Gegenwart",
         description:
           "Aufbau automatisierter Tests für eine interne Plattform zur Verarbeitung dynamischer Inspektionsformulare und Arbeitsabläufe. Beitrag zu QA-Prozessverbesserungen mit modernen Tools.",
@@ -172,7 +172,7 @@ export const de: Translations = {
   },
 
   companies: {
-    heading: "Vertraut von",
+    heading: "Erfahrung bei",
   },
 
   contact: {

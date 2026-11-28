@@ -22,14 +22,9 @@ export default function Companies() {
         <div className="animate-marquee flex w-max items-center gap-0">
           {[...companies, ...companies].map((company, index) => (
             <span key={`${company.name}-${index}`} className="flex items-center">
-              <a
-                href={company.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="whitespace-nowrap px-8 text-2xl font-semibold text-[var(--color-text-muted)]/50 transition-colors hover:text-[var(--color-accent-purple)] sm:text-3xl"
-              >
+              <span className="whitespace-nowrap px-8 text-2xl font-semibold text-[var(--color-text-muted)]/50 sm:text-3xl">
                 {company.name}
-              </a>
+              </span>
               <span className="text-[var(--color-text-muted)]/30">&#x2022;</span>
             </span>
           ))}

@@ -37,7 +37,7 @@ Sedem dnešných sekcií sa mení na šesť, aby platilo *jedna sekcia = jedna s
 |---|---|---|---|
 | 1 | Hero | 01 Nápad — noc, lampa, skica | Bez plávajúcich gulí. Jedna veta, jedno CTA. |
 | 2 | Ako pracujem | 02 Zadanie — whiteboard | Dnešné *About* sa preklápa z „kto som" na „ako pracujem". Štatistiky sa dopočítavajú pri scrolle. |
-| 3 | Práca | 03 Tvorba — monitory | Dnešné *Projects*. Tri case studies: Caterpillar, subenai, **tento web**. |
+| 3 | Práca | 03 Tvorba — monitory | Dnešné *Projects*. Tri case studies: enterprise client, subenai, **tento web**. |
 | 4 | Čím to overujem | 04 Testovanie — device lab | Dnešné *Skills*. Ukazovatele úrovní dobiehajú podľa scrollu. |
 | 5 | Kde to bežalo | 05 Pipeline — serverovňa | **Zlúčenie** *Experience* + *Companies* do jednej silnej sekcie. |
 | 6 | Kontakt | 06 Produkcia — svitanie | Formulár funkčne nezmenený (hCaptcha, validácia). |
@@ -198,7 +198,7 @@ Flutter, WebSockets, Stripe, Google/Apple Pay, mapy". Technológie a rozsah prá
 nesú váhu aj bez značky.
 
 **Dôsledok, ktorý sa musí ošetriť súčasne:** po odstránení zostáva na `/portfolio`
-jediný projekt (subenai) a na domovskej stránke tiež jediný (Caterpillar).
+jediný projekt (subenai) a na domovskej stránke tiež jediný (IT consulting company).
 Miesto zaplní **case study tohto webu** — Next.js 16, statický export, 5 jazykov,
 scroll-driven pozadie, vlastná optimalizácia obrázkov, testy. Pri cieli „web je
 dôkaz remesla" je to najvhodnejší možný obsah: návštevník číta o tom, na čom

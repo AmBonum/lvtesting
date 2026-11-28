@@ -41,8 +41,8 @@ export const aboutContent = {
 
 export const projects = [
   {
-    title: "QA Automation @ Caterpillar",
-    subtitle: "Enterprise Platform Testing · via Moxymind",
+    title: "QA Automation @ Enterprise client",
+    subtitle: "Enterprise Platform Testing · international industrial client (NDA)",
     description:
       "Contributing to test automation for an internal platform handling dynamic inspection forms and inspection workflows. Building Playwright test suites, writing test plans and test cases, and improving QA processes with modern tooling.",
     tags: ["Playwright", "Azure DevOps", "GitHub", "Copilot", "Enterprise"],
@@ -166,7 +166,7 @@ export const experience = [
   },
   {
     role: "QA Automation Engineer",
-    company: "Caterpillar Slovakia · via Moxymind",
+    company: "Contract via an IT consulting company",
     period: "Aug 2024 – Present",
     description:
       "Building automated tests for an internal platform handling dynamic inspection forms and workflows. Contributing to QA process improvements with modern tooling.",
@@ -239,10 +239,7 @@ export const experience = [
 ];
 
 export const companies = [
-  { name: "Caterpillar", url: "https://www.caterpillar.com" },
-  { name: "Moxymind", url: "https://moxymind.eu/" },
-  { name: "Masternaut", url: "https://www.masternaut.com" },
-  { name: "GlobalLogic", url: "https://www.globallogic.com" },
-  { name: "Ness KE", url: "https://www.ness.com" },
-  { name: "IAESTE", url: "https://www.iaeste.sk" },
+  { name: "GlobalLogic" },
+  { name: "Ness KE" },
+  { name: "IAESTE" },
 ];

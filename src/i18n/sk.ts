@@ -56,8 +56,8 @@ export const sk: Translations = {
     badgeDev: "Dev",
     items: [
       {
-        title: "QA Automatizácia @ Caterpillar",
-        subtitle: "Testovanie podnikovej platformy · cez Moxymind",
+        title: "QA Automatizácia @ enterprise klient",
+        subtitle: "Testovanie podnikovej platformy · medzinárodný priemyselný klient (NDA)",
         description:
           "Podieľam sa na testovej automatizácii internej platformy spracúvajúcej dynamické inšpekčné formuláre a pracovné postupy. Budujem testovacie sady v Playwright, píšem testovacie plány a prípady a zlepšujem QA procesy modernými nástrojmi.",
         highlights: [
@@ -121,7 +121,7 @@ export const sk: Translations = {
       },
       {
         role: "QA Automation Engineer",
-        company: "Caterpillar Slovakia · cez Moxymind",
+        company: "Kontrakt cez IT poradenskú spoločnosť",
         period: "Aug 2024 – Súčasnosť",
         description:
           "Budujem automatizované testy pre internú platformu spracúvajúcu dynamické inšpekčné formuláre a pracovné postupy. Podieľam sa na zlepšovaní QA procesov modernými nástrojmi.",
@@ -172,7 +172,7 @@ export const sk: Translations = {
   },
 
   companies: {
-    heading: "Spolupracoval som s",
+    heading: "Skúsenosti z",
   },
 
   contact: {

@@ -105,11 +105,6 @@ export default function RootLayout({
                 "Azure DevOps",
                 "CI/CD",
               ],
-              worksFor: {
-                "@type": "Organization",
-                name: "Caterpillar Slovakia (via Moxymind)",
-                url: "https://www.caterpillar.com",
-              },
               alumniOf: [
                 { "@type": "Organization", name: "GlobalLogic Slovakia" },
                 { "@type": "Organization", name: "Ness KE" },

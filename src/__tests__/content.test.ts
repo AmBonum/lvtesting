@@ -76,10 +76,10 @@ describe("experience", () => {
 });
 
 describe("companies", () => {
-  it("each company has name and valid URL", () => {
+  it("each company has a name and no outbound link", () => {
     for (const company of companies) {
       expect(company.name).toBeTruthy();
-      expect(company.url).toMatch(/^https?:\/\//);
+      expect(company).not.toHaveProperty("url");
     }
   });
 });
