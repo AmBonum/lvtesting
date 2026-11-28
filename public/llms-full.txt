@@ -52,7 +52,7 @@ Career stats: 5+ years in QA, 100+ test suites built, 6 companies served.
 
 ## Featured Projects
 
-### QA Automation at an enterprise client (via Moxymind)
+### QA Automation at an enterprise client (international industrial client, NDA)
 - Type: Enterprise Platform Testing
 - Description: Contributing to test automation for an internal platform handling dynamic inspection forms and inspection workflows
 - Responsibilities: Building Playwright test suites, writing test plans and test cases, improving QA processes with modern tooling
@@ -81,7 +81,7 @@ Career stats: 5+ years in QA, 100+ test suites built, 6 companies served.
    - Study materials, interactive tests, tutoring-session bookings, a parent portal and Stripe payments
    - Tools: Next.js, React, TypeScript, Supabase, Cloudflare Workers, Stripe, Playwright, Vitest
 
-2. **QA Automation Engineer at an enterprise client (via Moxymind)** — Aug 2024 – Present
+2. **QA Automation Engineer at an enterprise client (contract via an IT consulting company)** — Aug 2024 – Present
    - Building automated tests for an internal platform handling dynamic inspection forms and workflows
    - Contributing to QA process improvements with modern tooling
    - Tools: Playwright, VS Code, Copilot, Azure DevOps
@@ -115,9 +115,9 @@ Career stats: 5+ years in QA, 100+ test suites built, 6 companies served.
    - Features: pill organization, blood pressure tracking, daily care management
    - Tools: Android Studio, Flutter, Dart, JSON, XML
 
-## Companies & Clients
+## Experience from
 
-Moxymind, Masternaut, GlobalLogic, Ness KE, IAESTE
+GlobalLogic, Ness KE, IAESTE
 
 ## Technical Skills Matrix
 
@@ -154,4 +154,4 @@ Slovakia, EU. Available for remote work and on-site projects across Europe.
 Through the contact form at https://lvtesting.eu/#contact. Specify your project type and budget range.
 
 **What industries have been served?**
-Enterprise software, mobility/transport, medical software (GlobalLogic), telematics (Masternaut/Ness KE), education (EdTech), and non-profit (IAESTE).
+Enterprise software, mobility/transport, medical software (GlobalLogic), telematics (Ness KE), education (EdTech), and non-profit (IAESTE).

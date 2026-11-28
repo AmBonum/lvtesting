@@ -105,11 +105,6 @@ export default function RootLayout({
                 "Azure DevOps",
                 "CI/CD",
               ],
-              worksFor: {
-                "@type": "Organization",
-                name: "Moxymind",
-                url: "https://moxymind.eu/",
-              },
               alumniOf: [
                 { "@type": "Organization", name: "GlobalLogic Slovakia" },
                 { "@type": "Organization", name: "Ness KE" },
