@@ -107,8 +107,8 @@ export default function RootLayout({
               ],
               worksFor: {
                 "@type": "Organization",
-                name: "Caterpillar Slovakia (via Moxymind)",
-                url: "https://www.caterpillar.com",
+                name: "Moxymind",
+                url: "https://moxymind.eu/",
               },
               alumniOf: [
                 { "@type": "Organization", name: "GlobalLogic Slovakia" },

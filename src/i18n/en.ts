@@ -56,7 +56,7 @@ export const en: Translations = {
     badgeDev: "Dev",
     items: [
       {
-        title: "QA Automation @ Caterpillar",
+        title: "QA Automation @ Enterprise client",
         subtitle: "Enterprise Platform Testing · via Moxymind",
         description:
           "Contributing to test automation for an internal platform handling dynamic inspection forms and inspection workflows. Building Playwright test suites, writing test plans and test cases, and improving QA processes with modern tooling.",
@@ -121,7 +121,7 @@ export const en: Translations = {
       },
       {
         role: "QA Automation Engineer",
-        company: "Caterpillar Slovakia · via Moxymind",
+        company: "Enterprise client · via Moxymind",
         period: "Aug 2024 – Present",
         description:
           "Building automated tests for an internal platform handling dynamic inspection forms and workflows. Contributing to QA process improvements with modern tooling.",
