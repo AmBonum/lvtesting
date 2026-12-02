@@ -52,3 +52,6 @@ assets-src/
 
 # third-party Claude skill installed per machine (its launcher downloads a binary engine); not vendored
 .claude/skills/impeccable/
+
+# graphify knowledge graph (generated locally by `graphify update .`)
+graphify-out/

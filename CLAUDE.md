@@ -9,3 +9,4 @@
 - `/v2` (branch `v2-cinematic`) is `robots: noindex, nofollow` and stays that way until the redesign is chosen.
 - Redesign: two competing directions — Figma "Signal" vs branch `v2-cinematic`. Decision pending (Lubomír). Do not merge either into `main` before that decision.
 - Design tooling: the third-party Impeccable skill (`/impeccable`) is installed per machine into `.claude/skills/impeccable` (gitignored — its launcher downloads a binary engine, so it is not vendored); findings for the current homepage are in `docs/impeccable-audit-2026-10.md`.
+- For "where is / how does X work" questions in a large codebase, use `/graphify` (local project skill); rebuild the graph with `graphify update .` after changes (graph lives in git-ignored `graphify-out/`).
