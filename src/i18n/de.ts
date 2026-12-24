@@ -260,7 +260,7 @@ export const de: Translations = {
 
   privacy: {
     title: "Datenschutzerklärung",
-    lastUpdated: "Zuletzt aktualisiert: 14. April 2026",
+    lastUpdated: "Zuletzt aktualisiert: 25. Dezember 2026",
     backHome: "Zurück zur Startseite",
     sections: {
       controller: {
@@ -314,7 +314,7 @@ export const de: Translations = {
       rights: {
         heading: "Ihre Rechte gemäß der DSGVO",
         content: [
-          "Gemäß der Datenschutz-Grundverordnung (EU 2016/679) und dem slowakischen Gesetz 18/2018 Z.z. stehen Ihnen folgende Rechte zu:",
+          "Gemäß der Datenschutz-Grundverordnung (EU 2016/679) stehen Ihnen folgende Rechte zu:",
           "Auskunftsrecht — Sie können eine Kopie der über Sie gespeicherten Daten anfordern.",
           "Recht auf Berichtigung — Sie können die Korrektur unrichtiger Daten verlangen.",
           "Recht auf Löschung — Sie können die Löschung Ihrer Daten verlangen (\"Recht auf Vergessenwerden\").",

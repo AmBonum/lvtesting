@@ -260,7 +260,7 @@ export const cs: Translations = {
 
   privacy: {
     title: "Zásady ochrany osobních údajů",
-    lastUpdated: "Poslední aktualizace: 14. dubna 2026",
+    lastUpdated: "Poslední aktualizace: 25. prosince 2026",
     backHome: "Zpět na úvod",
     sections: {
       controller: {
