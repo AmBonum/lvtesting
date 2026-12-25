@@ -260,7 +260,7 @@ export const cs: Translations = {
 
   privacy: {
     title: "Zásady ochrany osobních údajů",
-    lastUpdated: "Poslední aktualizace: 14. dubna 2026",
+    lastUpdated: "Poslední aktualizace: 25. prosince 2026",
     backHome: "Zpět na úvod",
     sections: {
       controller: {
@@ -314,7 +314,7 @@ export const cs: Translations = {
       rights: {
         heading: "Vaše práva podle GDPR",
         content: [
-          "Podle Obecného nařízení o ochraně osobních údajů (EU 2016/679) a zákona č. 110/2019 Sb. o zpracování osobních údajů máte následující práva:",
+          "Podle Obecného nařízení o ochraně osobních údajů (EU 2016/679) máte následující práva:",
           "Právo na přístup — Můžete požádat o kopii údajů, které o vás uchováváme.",
           "Právo na opravu — Můžete nás požádat o opravu nepřesných údajů.",
           "Právo na výmaz — Můžete nás požádat o vymazání vašich údajů (\"právo být zapomenut\").",

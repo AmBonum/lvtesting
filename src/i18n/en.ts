@@ -260,7 +260,7 @@ export const en: Translations = {
 
   privacy: {
     title: "Privacy Policy",
-    lastUpdated: "Last updated: April 14, 2026",
+    lastUpdated: "Last updated: December 25, 2026",
     backHome: "Back to home",
     sections: {
       controller: {
@@ -314,7 +314,7 @@ export const en: Translations = {
       rights: {
         heading: "Your rights under GDPR",
         content: [
-          "Under the General Data Protection Regulation (EU 2016/679) and Slovak Act 18/2018 Z.z., you have the following rights:",
+          "Under the General Data Protection Regulation (EU 2016/679), you have the following rights:",
           "Right of access — You can request a copy of the data we hold about you.",
           "Right to rectification — You can ask us to correct inaccurate data.",
           "Right to erasure — You can ask us to delete your data (\"right to be forgotten\").",

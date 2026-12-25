@@ -260,7 +260,7 @@ export const es: Translations = {
 
   privacy: {
     title: "Política de Privacidad",
-    lastUpdated: "Última actualización: 14 de abril de 2026",
+    lastUpdated: "Última actualización: 25 de diciembre de 2026",
     backHome: "Volver al inicio",
     sections: {
       controller: {
@@ -314,7 +314,7 @@ export const es: Translations = {
       rights: {
         heading: "Tus derechos según el RGPD",
         content: [
-          "En virtud del Reglamento General de Protección de Datos (UE 2016/679) y la Ley eslovaca 18/2018 Z.z., dispones de los siguientes derechos:",
+          "En virtud del Reglamento General de Protección de Datos (UE 2016/679), dispones de los siguientes derechos:",
           "Derecho de acceso — Puedes solicitar una copia de los datos que tenemos sobre ti.",
           "Derecho de rectificación — Puedes pedirnos que corrijamos datos inexactos.",
           "Derecho de supresión — Puedes pedirnos que eliminemos tus datos (\"derecho al olvido\").",
