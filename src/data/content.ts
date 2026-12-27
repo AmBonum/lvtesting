@@ -95,7 +95,7 @@ export const projects = [
       "Full-stack development: Next.js 16 / React 19 / TypeScript, deployed to Cloudflare Workers (@opennextjs/cloudflare)",
       "Data layer and authentication on Supabase (Postgres, RLS policies), payments via Stripe",
       "Extensive testing: Playwright (e2e — desktop/mobile/visual/R2 bindings), Vitest (unit + integration), accessibility, security and performance tests",
-      "WCAG 2.2 AA accessibility, i18n (next-intl), a custom design system; subagent-driven development with AI",
+      "Accessibility following WCAG 2.2 AA, i18n (next-intl), a custom design system; subagent-driven development with AI",
     ],
   },
 ];
