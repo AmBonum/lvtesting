@@ -171,6 +171,8 @@ interface WebProjectData {
   id: string;
   name: string;
   logo: string;
+  /** App icon shown beside the wordmark in the expanded card. */
+  icon?: string;
   year: string;
   tagline: string;
   description: string;
@@ -275,6 +277,16 @@ function ExpandedProjectCard({
         <div className="flex items-center gap-4">
           <div>
             <div className="mb-1 flex flex-wrap items-center gap-2">
+              {project.icon && (
+                <Image
+                  src={project.icon}
+                  alt=""
+                  width={60}
+                  height={60}
+                  unoptimized
+                  className="mr-1.5 h-[60px] w-[60px] flex-shrink-0 rounded-[14px]"
+                />
+              )}
               <Image
                 src={project.logo}
                 alt={project.name}
@@ -423,11 +435,11 @@ export default function PortfolioPage() {
       id: "monitor",
       name: "Monitor zo slovenčiny",
       logo: "/monitor-logo.svg",
+      icon: "/monitor-icon.jpeg",
       year: p.monitor.year,
       tagline: p.monitor.tagline,
       description: p.monitor.description,
       features: p.monitor.features,
-      visitUrl: "https://monitor-zo-slovenciny.volckin.workers.dev",
       visitLabel: p.monitor.visitSite,
       subtitle: "Education · Full-Stack · EdTech",
       techStack: monitorTechStack,

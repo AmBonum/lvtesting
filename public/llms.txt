@@ -26,7 +26,7 @@ Key facts:
 
 - [QA Automation at an enterprise client](https://lvtesting.eu/#projects): Enterprise platform testing for dynamic inspection forms and workflows. Playwright test suites, Azure DevOps CI/CD, AI-assisted development with GitHub Copilot.
 - [lvtesting.eu](https://lvtesting.eu/#projects): This site — a static-export Next.js application with Framer Motion animations, five languages and a tested contact pipeline. Next.js 16, TypeScript, Tailwind CSS 4, Framer Motion, Vitest.
-- [Monitor zo slovenčiny](https://lvtesting.eu/portfolio/): Ongoing since Sep 2026 — full-stack educational platform preparing pupils for the Slovak-language Testovanie 9 exam: study library, interactive tests, tutoring-session bookings, parent portal and Stripe payments. Next.js 16, React 19, TypeScript, Supabase, Cloudflare Workers and R2, Stripe, Playwright, Vitest. Live: https://monitor-zo-slovenciny.volckin.workers.dev
+- [Monitor zo slovenčiny](https://lvtesting.eu/portfolio/): Ongoing since Sep 2026 — educational web application for preparing for the Slovak-language Testovanie 9 exam: study library, interactive tests and dictations, class assignments, school licenses, parent accounts, tutoring lessons and Stripe payments. Next.js 16, React 19, TypeScript, Supabase, Cloudflare Workers and R2, Stripe, Playwright, Vitest.
 
 ## Experience & Companies
 
