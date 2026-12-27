@@ -411,14 +411,14 @@ export const de: Translations = {
     },
     monitor: {
       tagline:
-        "Monitor zo slovenčiny ist eine Lern-Webanwendung zur Vorbereitung auf das Testovanie 9. Die Schüler lernen darin und probieren Tests aus, die Eltern verfolgen ihren Fortschritt, die Lehrkräfte stellen der ganzen Klasse Aufgaben und die Nachhilfelehrerin verwaltet alles an einem Ort.",
+        "Monitor zo slovenčiny ist eine Lern-Webanwendung zur Vorbereitung auf das Testovanie 9. Die Schüler lernen darin und probieren Tests aus, die Eltern verfolgen ihren Fortschritt, die Lehrkräfte stellen der ganzen Klasse Aufgaben und die Nachhilfelehrerin verwaltet alles von einem Ort aus.",
       description:
         "Ich entwerfe und programmiere sie vollständig, von der Datenbank bis zum Design. Sie verbindet eine Lernbibliothek, interaktive Tests und Diktate, Nachhilfestunden und die Arbeit mit Schulen. Sie funktioniert auf dem Computer und auf dem Telefon und lässt sich mit der Tastatur bedienen.",
       tech:
         "Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Supabase · Cloudflare Workers · Cloudflare R2 · Stripe · next-intl · Playwright · Vitest",
       visitSite: "Website besuchen",
       features: [
-        "Lernbibliothek: Theorie, Begriffskarten, Tests und Diktate mit Tonaufnahme",
+        "Lernbibliothek: Theorie, Begriffslandkarten, Tests und Diktate mit Tonaufnahme",
         "Interaktive Tests mit automatischer Auswertung und Punktevergabe",
         "Klassenaufgaben: Schüler treten mit einem Code ohne Registrierung bei, die Lehrkraft sieht die Ergebnisse",
         "Schullizenzen mit einem Probemonat",
